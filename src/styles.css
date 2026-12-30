@@ -119,3 +119,25 @@
 .switchRow{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
 .switchRow input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:#167b43}
 .switchRow small{display:block;color:#718078;margin-top:3px}
+
+/* Social media buttons */
+.social{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px}
+.socialTitle{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5b6b6e}
+.socialRow{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.socialBtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:40px;height:40px;border-radius:50%;color:#fff;text-decoration:none;font-size:13px;font-weight:600;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease;box-shadow:0 2px 6px rgba(10,79,85,.22)}
+.socialBtn:hover,.socialBtn:focus-visible{transform:translateY(-2px);box-shadow:0 6px 14px rgba(10,79,85,.3);filter:brightness(1.07);outline:none}
+.socialBtn:focus-visible{outline:2px solid #c4874a;outline-offset:2px}
+.social.withLabels .socialBtn{width:auto;height:40px;padding:0 16px;border-radius:999px}
+.socialBtn.linkedin{background:#0a66c2}
+.socialBtn.youtube{background:#ff0000}
+.socialBtn.facebook{background:#1877f2}
+.socialBtn.instagram{background:linear-gradient(45deg,#f9a03f 0%,#e1306c 50%,#7b3fe4 100%)}
+.socialBtn.whatsapp{background:#25d366}
+.socialBtn.email{background:#0f7b78}
+.socialBtn.youtube{--yt-play:#ff0000}
+.socialBtn.youtube svg path:last-child{fill:#fff}
+aside .social{margin:10px 0 6px}
+aside .socialTitle{color:rgba(255,255,255,.75)}
+aside .socialRow{gap:6px}
+aside .socialBtn{width:30px;height:30px;box-shadow:none}
+aside .socialBtn svg{width:16px;height:16px}
