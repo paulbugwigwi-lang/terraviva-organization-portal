@@ -21,6 +21,12 @@ Deno.serve(async (req) => {
       return new Response(JSON.stringify({ error: "Admin approval required." }), { status: 403 });
     }
 
+    // Admins who turned on an authenticator must have entered the code in this session.
+    const { data: mfaOk, error: mfaError } = await userClient.rpc("mfa_ok");
+    if (mfaError || mfaOk !== true) {
+      return new Response(JSON.stringify({ error: "Authenticator code required." }), { status: 403 });
+    }
+
     const { user_id } = await req.json();
     if (!user_id || user_id === caller.id) {
       return new Response(JSON.stringify({ error: "Invalid target user." }), { status: 400 });
