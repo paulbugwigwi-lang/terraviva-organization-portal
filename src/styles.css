@@ -141,3 +141,6 @@ aside .socialTitle{color:rgba(255,255,255,.75)}
 aside .socialRow{gap:6px}
 aside .socialBtn{width:30px;height:30px;box-shadow:none}
 aside .socialBtn svg{width:16px;height:16px}
+
+.maintenanceScreen{max-width:420px;text-align:center}
+.statusBanner{display:flex;gap:8px;align-items:center;padding:10px 14px;margin-bottom:14px;border-radius:10px;background:#fff3cd;color:#664d03;font-weight:600}
